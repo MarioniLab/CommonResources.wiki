@@ -177,3 +177,7 @@ This greatly simplifies transfer to Tier III during data archiving, as manual re
 Note that any content added to Tier III becomes read-only after a certain period of time (~1 month).
 Thus, users should only transfer files when they are certain that those files will not change.
 However, new content can be added to a directory at any time.
+
+# Authors
+
+Aaron Lun, written on 28th January 2019.
