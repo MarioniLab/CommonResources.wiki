@@ -2,9 +2,12 @@
 
 Data storage facilities can be split into three categories:
 
-- Tier I (a.k.a. scratch), for files being actively used in calculations.
-- Tier II, for files related to active projects.
+- Tier I (a.k.a. scratch), for files being actively used in calculations. 
+1 GB available for each of the two scratch locations for the entire group.
+- Tier II, for files related to active projects. 
+10 GB available for the entire group.
 - Tier III, for files related to inactive projects.
+Effectively no space limits.
 
 This document will be largely concerned with what belongs in Tier III, and how this is to be organized.
 
