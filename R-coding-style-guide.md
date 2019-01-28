@@ -108,6 +108,12 @@ Functions should only use variables passed via arguments.
    FUN(1) # gives 2:51
    ```
 
+Code should not contain absolute file paths.
+
+- This interferes with portable execution of the code.
+Users should use relative file paths if the code is intended for public consumption.
+Redirection to files on a real system can be achieved with soft-links that are set-up prior to analysis.
+
 # Other formatting
 
 Lines should not be longer than 150 characters, including the indenting at the front.
