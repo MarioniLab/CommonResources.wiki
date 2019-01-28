@@ -77,7 +77,9 @@ The exception is that of class constructors, which can follow the nomenclature o
 
 If these rules are violated, they should be violated consistently for a given project or package.
 
-Needless to say, all R files should have the extension `.R`.
+All R source files should have the extension `.R` (upper-case).
+All Rmarkdown files should have the extension `.Rmd` (upper-case R only).
+This makes it clear what the files contain internally.
 
 # Actual code
 
@@ -106,8 +108,31 @@ Functions should only use variables passed via arguments.
    FUN(1) # gives 2:51
    ```
 
-# Miscellaneous
+# Other formatting
 
 Lines should not be longer than 150 characters, including the indenting at the front.
 
 - Improves readability.
+
+In Rmarkdown files, code blocks should aim to be no longer than 10 lines.
+
+- Code should be interspersed with text describing the function of the code.
+This improves readability and understanding of the function of the code.
+Users should **not** write a giant code block accompanied by a giant block of text describing it.
+- Known exceptions occur for code to create plots or to define functions.
+In such cases, the code block should only contain the minimum code required to generate the plot or function.
+Function definitions should also generally occur in a separate block from their invocation.
+
+Functions should aim to be no longer than 50 lines.
+
+- Improves readability. 
+Longer functions should be split up into subfunctions for easier comprehension.
+
+Rmarkdown files should aim to be no longer than 1000 lines.
+
+- Improves modularity.
+It is often the case that very long analysis scripts can be split into submodules for separate execution.
+This often improves readability and comprehension (the need to understand of one submodule is isolated from the rest).
+Separate execution will also more quickly detect problems with variables being inadvertently re-used in later independent parts of the analysis.
+Users are recommended to serialize objects to disk with `saveRDS` if they are required for later submodules.
+
