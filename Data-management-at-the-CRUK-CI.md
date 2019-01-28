@@ -3,7 +3,7 @@
 Data storage facilities can be split into three categories:
 
 - Tier I (a.k.a. scratch), for files being actively used in calculations. 
-1 GB available for each of the two scratch locations for the entire group.
+1 GB is available for each of the two scratch locations for the entire group.
 - Tier II, for files related to active projects. 
 10 GB available for the entire group.
 - Tier III, for files related to inactive projects.
@@ -11,7 +11,7 @@ Effectively no space limits.
 
 This document will be largely concerned with what belongs in Tier III, and how this is to be organized.
 
-# What belongs in tier III?
+# What belongs in Tier III?
 
 Tier III storage is intended for **raw** experimental data related to inactive projects, published or dead.
 In these projects, members of the Marioni group should either be responsible for generating the data or be the primary data analyst on the project.
@@ -143,7 +143,7 @@ Data added by <put name here>, archived on 20XX-XX-XX.
 ```
 
 Generally, the file manifest only needs to give a broad description of what is in each folder.
-Specifics will be described in the leaf READMEs.
+Specifics will be described in the leaf `README.md` files.
 
 ## Writing the leaf READMEs
 
@@ -168,7 +168,7 @@ If there are many files, you can instead refer to an associated metadata table, 
 In this case, the `Manifest` section only needs a rough overview of the data in this leaf directory,
 e.g., the available conditions, the number of replicates for each condition.
 
-# Moving stuff onto tier III
+# Moving stuff onto Tier III
 
 We recommend using `hpcgate`, where Tier III storage can be accessed via `/archive/Groups/JMLab/fs01`.
 It is simple to `scp` files from Tier II (`/mnt/nas2-data`) to Tier III on this server.
