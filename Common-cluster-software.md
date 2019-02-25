@@ -42,7 +42,7 @@ To compile:
     ```sh
     ln -sf R-[MAJOR]-[MINOR]-branch release
     ```
-3. Run `./tools/rsync-recommended` to download recommended packages.
+3. Enter `release` and run `./tools/rsync-recommended` to download recommended packages.
 4. Run `./configure` via the `README.md` instructions, which uses the updated GCC.
 5. Run `make` to build the binaries.
 6. It is also a good idea to forcibly update all packages in case the binary interfaces have changed:
@@ -57,9 +57,9 @@ The **Bioc-devel** version of R will either run on R-devel or the latest release
 If it runs on R-devel, then the same instructions above can be used, except:
 
 - The repository should be checked out from `https://svn.r-project.org/R/trunk`.
-- `release` should be replaced with `devel`.
+- All uses of `release` should be replaced with `devel`.
 
 If it runs on the latest release version of R, the same instructions can be used, except:
 
-- `release` should be replaced with `devel`.
+- All uses of `release` should be replaced with `devel`.
 - The final install command should be preceded by `BiocManager::install(version="devel")`
