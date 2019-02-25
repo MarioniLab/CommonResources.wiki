@@ -27,7 +27,7 @@ If you're making a new repository, study the labels to see which group is most a
 In addition, please respect the following aesthetics:
 
 - Each group has a specific Pokemon type scheme for the repository avatars - for example, software-related repositories have [water-type avatars](https://jmlab-gitlab.cruk.cam.ac.uk/software).
-- If making a new group, the avatar for that group should be some image of the [Professor](https://myanimelist.net/character/41055/Hakase_Shinonome) from [Nichijou](https://myanimelist.net/anime/10165/Nichijou).
+- When making a new group, the avatar for that group should be an image of the [Professor](https://myanimelist.net/character/41055/Hakase_Shinonome).
 
 Mirroring a GitHub repository is as simple as adding a new `remote` and pushing to it.
 
