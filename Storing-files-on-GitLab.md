@@ -52,9 +52,10 @@ fatal: the remote end hung up unexpectedly
 Everything up-to-date
 ```
 
-... while for LFS uploads, this looks like:
+For LFS uploads, the upload will either stall if content type checks are enabled, or will fail like:
 
 ```
+$ git config lfs.contenttype false # no content type checks.
 $ git push 
 Fatal error: Server error: https://jmlab-gitlab.cruk.cam.ac.uk/teaching/scTeachingFiles.git/gitlab-lfs/objects/c8c5a466496cf6e4a50d3f6cf203e729ca59737e744772f5f8ea25d3c2c490bc/29483   
 error: failed to push some refs to 'https://jmlab-gitlab.cruk.cam.ac.uk/teaching/scTeachingFiles'
