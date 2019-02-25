@@ -21,13 +21,17 @@ rather than
 https://[github-username]@github.com/MarioniLab/[reponame]
 ```
 
+There is also a `cri.camres.org` version of the GitLab path that occasionally shows up in the automatically-generated documentation 
+(e.g., when creating a new repository).
+Do **not** use this.
+
 Different "groups" are available for different repository types, e.g., dead projects, published projects, software.
 If you're making a new repository, study the labels to see which group is most appropriate.
 Each group also has a specific type scheme for the repository avatars - for example, software-related repositories have water-type avatars.
 
 Mirroring a GitHub repository is as simple as adding a new `remote` and pushing to it.
 
-Detailed instructions on using Git-LFS can be found (elsewhere)[https://git-lfs.github.com/].
+Detailed instructions on using Git-LFS can be found [elsewhere](https://git-lfs.github.com/).
 
 # Dealing with firewall problems
 
