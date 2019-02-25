@@ -24,10 +24,10 @@ A GitLab account must be set up separately by contacting the CI IT staff.
 
 Different "groups" are available for different repository types, e.g., dead projects, published projects, software.
 If you're making a new repository, study the labels to see which group is most appropriate.
-In addition:
+In addition, please respect the following aesthetics:
 
 - Each group has a specific Pokemon type scheme for the repository avatars - for example, software-related repositories have [water-type avatars](https://jmlab-gitlab.cruk.cam.ac.uk/software).
-- The avator for each group should be some image of the [Professor](https://myanimelist.net/character/41055/Hakase_Shinonome) from [Nichijou](https://myanimelist.net/anime/10165/Nichijou).
+- If making a new group, the avatar for that group should be some image of the [Professor](https://myanimelist.net/character/41055/Hakase_Shinonome) from [Nichijou](https://myanimelist.net/anime/10165/Nichijou).
 
 Mirroring a GitHub repository is as simple as adding a new `remote` and pushing to it.
 
