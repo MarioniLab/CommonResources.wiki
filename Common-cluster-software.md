@@ -63,3 +63,33 @@ If it runs on the latest release version of R, the same instructions can be used
 
 - All uses of `release` should be replaced with `devel`.
 - The final install command should be preceded by `BiocManager::install(version="devel")`
+
+# Unsupported file locking
+
+For efficiency purposes, the Lustre filesystem at the CI does not support POSIX file locks.
+**This will not change**, so don't ask the IT staff about it.
+Rather, many applications will have options to disable the need for file locking, and these should be set as necessary.
+For example, users of applications based on the HDF5 library should set:
+
+```sh
+# Add to .bash_profile
+export HDF5_USE_FILE_LOCKING=FALSE
+```
+
+SQL-based applications can also be affected. 
+
+# Shared library paths
+
+One annoyance of the CI cluster is that the link-resolved absolute path of the home directory differs between the head and worker nodes.
+Specifically, the head node contains soft links that mimic the path on the worker nodes, but in some circumstances, such links are resolved into paths that do not exist on the worker nodes.
+This means that some binaries compiled on the head node (containing hard-coded absolute paths to shared libraries) will not run on the worker nodes.
+Most obvious failures will occur for R packages dependent on _Rhtslib_ or _beachmat_, and can be fixed by forcing the compiler to not resolve soft links via:
+
+```sh
+export RHTSLIB_RPATH=/Users/jmlab/software/R/release/library/Rhtslib/usrlib
+export BEACHMAT_RPATH=/Users/jmlab/software/R/release/library/beachmat/lib
+```
+
+
+
+
