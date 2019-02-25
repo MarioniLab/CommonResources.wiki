@@ -1,8 +1,8 @@
 # Overview
 
 The Marioni group has some common software available on the CRUK CI clusters, accessible at `/Users/jmlab`.
-The aim is toavoid multiple users re-installing the same software and using up file space in their home directories.
-The common commands can be made available by adding `/Users/jmlab/bin` to your `PATH` in your `.bash_profile`:
+The aim is to prevent multiple users re-installing the same software and using up file space in their home directories.
+The relevant commands can be made available by adding `/Users/jmlab/bin` to your `PATH` in your `.bash_profile`:
 
 ```sh
 /home/jmlab/bin:$PATH
