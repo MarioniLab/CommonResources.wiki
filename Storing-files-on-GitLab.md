@@ -9,25 +9,22 @@ This has three main purposes:
 
 # Using GitLab
 
-Pushing to this repository is the same as pushing to Github, except that the path starts with:
+Pushing to this repository is the same as pushing to Github, except that the `git remote` path has the form:
 
 ```
 https://[gitlab-username]@jmlab-gitlab.cruk.cam.ac.uk/[groupname]/[reponame]
 ```
 
-rather than
-
-```
-https://[github-username]@github.com/MarioniLab/[reponame]
-```
-
-There is also a `cri.camres.org` version of the GitLab path that occasionally shows up in the automatically-generated documentation 
+There is also a `cri.camres.org` version of this path that occasionally shows up in the automatically-generated documentation 
 (e.g., when creating a new repository).
 Do **not** use this.
 
+Your GitLab username is **not** the same as your CI log-in.
+A GitLab account must be set up separately by contacting the CI IT staff.
+
 Different "groups" are available for different repository types, e.g., dead projects, published projects, software.
 If you're making a new repository, study the labels to see which group is most appropriate.
-Each group also has a specific Pokemon type scheme for the repository avatars - for example, software-related repositories have water-type avatars.
+Each group also has a specific Pokemon type scheme for the repository avatars - for example, software-related repositories have [water-type avatars](https://jmlab-gitlab.cruk.cam.ac.uk/software).
 
 Mirroring a GitHub repository is as simple as adding a new `remote` and pushing to it.
 
