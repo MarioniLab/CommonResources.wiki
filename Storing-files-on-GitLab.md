@@ -61,4 +61,4 @@ Fatal error: Server error: https://jmlab-gitlab.cruk.cam.ac.uk/teaching/scTeachi
 error: failed to push some refs to 'https://jmlab-gitlab.cruk.cam.ac.uk/teaching/scTeachingFiles'
 ```
 
-If you encounter these issues, contact CI's IT staff with a reproducible example involving the offending file(s).
+If you encounter these issues, submit a help ticket to CI's IT staff with a reproducible example involving the offending file(s). They are familiar with this problem and can usually resolve it quickly.
