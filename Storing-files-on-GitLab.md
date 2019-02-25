@@ -27,7 +27,7 @@ Do **not** use this.
 
 Different "groups" are available for different repository types, e.g., dead projects, published projects, software.
 If you're making a new repository, study the labels to see which group is most appropriate.
-Each group also has a specific type scheme for the repository avatars - for example, software-related repositories have water-type avatars.
+Each group also has a specific Pokemon type scheme for the repository avatars - for example, software-related repositories have water-type avatars.
 
 Mirroring a GitHub repository is as simple as adding a new `remote` and pushing to it.
 
