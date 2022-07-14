@@ -1,3 +1,5 @@
+__NOTE: THE GITLAB SERVER HAS BEEN TAKEN OFFLINE - ALL CONTENT IS AVAILABLE AT: https://content.cruk.cam.ac.uk/jmlab/Gitlab/__
+
 # Overview
 
 The Marioni group has a dedicated GitLab server, accessible at https://jmlab-gitlab.cruk.cam.ac.uk.
